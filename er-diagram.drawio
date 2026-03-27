@@ -1,0 +1,227 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" version="29.6.1">
+  <diagram id="eR1X7q4uVhK6zPqL1AqU" name="Page-1" compressed="false">
+    <mxGraphModel dx="1226" dy="620" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="city_box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="220" width="240" x="40" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="city_line1" parent="1" style="shape=rect;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="1" width="240" x="40" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="city_line2" parent="1" style="shape=rect;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="1" width="240" x="40" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="city_line3" parent="1" style="shape=rect;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="1" width="240" x="40" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="city_vline_pk" parent="1" style="shape=rect;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="25" width="1" x="80" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="city_header" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;strokeColor=none;fillColor=none;" value="City" vertex="1">
+          <mxGeometry height="30" width="240" x="40" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="city_pk_left" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;strokeColor=none;fillColor=none;" value="PK" vertex="1">
+          <mxGeometry height="25" width="40" x="40" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="city_pk_right" parent="1" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;strokeColor=none;fillColor=none;" value="city_id" vertex="1">
+          <mxGeometry height="25" width="200" x="80" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="city_attr_label" parent="1" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontStyle=1;strokeColor=none;fillColor=none;" value="Attributes" vertex="1">
+          <mxGeometry height="20" width="240" x="40" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="city_attr_list" parent="1" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;strokeColor=none;fillColor=none;" value="city_name&#xa;latitude&#xa;longitude&#xa;mapped_node_id (FK)" vertex="1">
+          <mxGeometry height="145" width="240" x="40" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="node_box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="200" width="250" x="300" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="node_line1" parent="1" style="shape=rect;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="1" width="250" x="300" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="node_line2" parent="1" style="shape=rect;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="1" width="250" x="300" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="node_line3" parent="1" style="shape=rect;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="1" width="250" x="300" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="node_vline_pk" parent="1" style="shape=rect;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="25" width="1" x="340" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="node_header" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;strokeColor=none;fillColor=none;" value="Node" vertex="1">
+          <mxGeometry height="30" width="250" x="300" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="node_pk_left" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;strokeColor=none;fillColor=none;" value="PK" vertex="1">
+          <mxGeometry height="25" width="40" x="300" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="node_pk_right" parent="1" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;strokeColor=none;fillColor=none;" value="node_id" vertex="1">
+          <mxGeometry height="25" width="210" x="340" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="node_attr_label" parent="1" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontStyle=1;strokeColor=none;fillColor=none;" value="Attributes" vertex="1">
+          <mxGeometry height="20" width="250" x="300" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="node_attr_list" parent="1" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;strokeColor=none;fillColor=none;" value="latitude&#xa;longitude&#xa;node_type (Road / Rail / Terminal)" vertex="1">
+          <mxGeometry height="125" width="250" x="300" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="230" width="300" x="750" y="31" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_line1" parent="1" style="shape=rect;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="1" width="300" x="750" y="61" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_line2" parent="1" style="shape=rect;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="1" width="300" x="750" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_line3" parent="1" style="shape=rect;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="1" width="300" x="750" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_vline_pk" parent="1" style="shape=rect;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="25" width="1" x="790" y="61" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_header" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;strokeColor=none;fillColor=none;" value="Edge" vertex="1">
+          <mxGeometry height="30" width="300" x="750" y="31" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_pk_left" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;strokeColor=none;fillColor=none;" value="PK" vertex="1">
+          <mxGeometry height="25" width="40" x="750" y="61" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_pk_right" parent="1" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;strokeColor=none;fillColor=none;" value="edge_id" vertex="1">
+          <mxGeometry height="25" width="260" x="790" y="61" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_attr_label" parent="1" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontStyle=1;strokeColor=none;fillColor=none;" value="Attributes" vertex="1">
+          <mxGeometry height="20" width="300" x="750" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_attr_list" parent="1" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;strokeColor=none;fillColor=none;" value="source_node (FK)&#xa;destination_node (FK)&#xa;mode (Road / Rail)&#xa;distance_km&#xa;time_h&#xa;cost&#xa;environmental_impact (energy-equivalent)" vertex="1">
+          <mxGeometry height="155" width="300" x="750" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="route_box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="230" width="260" x="430" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="route_line1" parent="1" style="shape=rect;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="1" width="260" x="430" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="route_line2" parent="1" style="shape=rect;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="1" width="260" x="430" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="route_line3" parent="1" style="shape=rect;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="1" width="260" x="430" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="route_vline_pk" parent="1" style="shape=rect;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="25" width="1" x="470" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="route_header" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;strokeColor=none;fillColor=none;" value="Route" vertex="1">
+          <mxGeometry height="30" width="260" x="430" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="route_pk_left" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;strokeColor=none;fillColor=none;" value="PK" vertex="1">
+          <mxGeometry height="25" width="40" x="430" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="route_pk_right" parent="1" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;strokeColor=none;fillColor=none;" value="route_id" vertex="1">
+          <mxGeometry height="25" width="220" x="470" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="route_attr_label" parent="1" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontStyle=1;strokeColor=none;fillColor=none;" value="Attributes" vertex="1">
+          <mxGeometry height="20" width="260" x="430" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="route_attr_list" parent="1" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;strokeColor=none;fillColor=none;" value="source_city_id (FK)&#xa;destination_city_id (FK)&#xa;total_time&#xa;total_cost&#xa;environmental_impact&#xa;distance_km&#xa;transfers&#xa;fitness_score" vertex="1">
+          <mxGeometry height="155" width="260" x="430" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;" value="" vertex="1">
+          <mxGeometry height="90" width="210" x="770" y="431" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_line1" parent="1" style="shape=rect;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="1" width="210" x="770" y="461" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_line2" parent="1" style="shape=rect;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="1" width="210" x="770" y="491" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_vline1" parent="1" style="shape=rect;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="60" width="1" x="820" y="461" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_header" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;strokeColor=none;fillColor=none;" value="Route_Edge_Link" vertex="1">
+          <mxGeometry height="30" width="210" x="770" y="431" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_pkfk_left1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;strokeColor=none;fillColor=none;" value="PK/FK" vertex="1">
+          <mxGeometry height="30" width="50" x="770" y="461" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_pkfk_right1" parent="1" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;strokeColor=none;fillColor=none;" value="route_id" vertex="1">
+          <mxGeometry height="30" width="160" x="820" y="461" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_pkfk_left2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;strokeColor=none;fillColor=none;" value="PK/FK" vertex="1">
+          <mxGeometry height="30" width="50" x="770" y="491" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_pkfk_right2" parent="1" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;strokeColor=none;fillColor=none;" value="edge_id" vertex="1">
+          <mxGeometry height="30" width="160" x="820" y="491" as="geometry" />
+        </mxCell>
+        <mxCell id="maps_to" parent="1" style="shape=rhombus;whiteSpace=wrap;html=1;" value="Maps To" vertex="1">
+          <mxGeometry height="60" width="90" x="115" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="starts_at" parent="1" style="shape=rhombus;whiteSpace=wrap;html=1;" value="Starts At" vertex="1">
+          <mxGeometry height="60" width="90" x="600" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ends_at" parent="1" style="shape=rhombus;whiteSpace=wrap;html=1;" value="Ends At" vertex="1">
+          <mxGeometry height="60" width="90" x="600" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="originates" parent="1" style="shape=rhombus;whiteSpace=wrap;html=1;" value="Originates From" vertex="1">
+          <mxGeometry height="60" width="110" x="240" y="461" as="geometry" />
+        </mxCell>
+        <mxCell id="terminates" parent="1" style="shape=rhombus;whiteSpace=wrap;html=1;" value="Terminates At" vertex="1">
+          <mxGeometry height="60" width="110" x="240" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="comprises" parent="1" style="shape=rhombus;whiteSpace=wrap;html=1;" value="Comprises" vertex="1">
+          <mxGeometry height="60" width="110" x="845" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="city_box" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;startArrow=ERmany;startFill=0;html=1;" target="maps_to">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="maps_to" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERone;endFill=0;startArrow=none;html=1;" target="node_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="node_box" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;startArrow=ERone;startFill=0;html=1;" target="starts_at">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="starts_at" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERmany;endFill=0;startArrow=none;html=1;" target="edge_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="node_box" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;startArrow=ERone;startFill=0;html=1;" target="ends_at">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="ends_at" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERmany;endFill=0;startArrow=none;html=1;" target="edge_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="city_box" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;startArrow=ERone;startFill=0;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="originates">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="160" y="460" />
+              <mxPoint x="220" y="460" />
+              <mxPoint x="220" y="491" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="originates" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERmany;endFill=0;startArrow=none;html=1;" target="route_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="city_box" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;startArrow=ERone;startFill=0;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="terminates">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="160" y="560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="terminates" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERmany;endFill=0;startArrow=none;html=1;" target="route_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="edge_box" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;startArrow=ERone;startFill=0;html=1;" target="comprises">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="comprises" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERmany;endFill=0;startArrow=none;html=1;dashed=1;" target="rel_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FdaZj__0pVLLKd5w6_O8-2" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="rel_pkfk_left2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="690" y="496" as="sourcePoint" />
+            <mxPoint x="740" y="446" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

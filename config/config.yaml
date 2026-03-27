@@ -1,0 +1,166 @@
+# ACO-MORO Configuration File
+
+# Graph Configuration
+graph:
+  region: "western_india"
+  transport_modes: ["road", "rail"]
+  bbox: [68.0, 15.0, 78.0, 25.0]  # [min_lon, min_lat, max_lon, max_lat]
+
+# Transfer Penalties
+transfer_penalties:
+  road_to_rail:
+    time_hours: 6.0
+    cost_rupees: 2000.0
+  rail_to_road:
+    time_hours: 6.0
+    cost_rupees: 2000.0
+
+# ACO Parameters
+aco:
+  num_ants: 50
+  num_iterations: 100
+  alpha: 1.0          # Pheromone importance
+  beta: 2.0           # Heuristic importance
+  rho: 0.1            # Evaporation rate
+  q0: 0.9             # Exploration vs exploitation
+  tau0: 0.1           # Initial pheromone
+
+# Transport Parameters
+road:
+  avg_speed_kmh: 60.0
+  cost_per_km: 8.0
+  co2_per_km: 0.12    # kg CO2 per km
+
+rail:
+  avg_speed_kmh: 80.0
+  cost_per_km: 3.0
+  co2_per_km: 0.04    # kg CO2 per km
+
+# Predictive Analytics Configuration
+predictive_analytics:
+  enabled: true
+  traffic_patterns:
+    enabled: true
+    data_source: "historical"
+    update_frequency_hours: 24
+  weather_integration:
+    enabled: true
+    api_provider: "openweathermap"
+    update_frequency_hours: 6
+    free_tier_calls_per_day: 1000
+  fuel_optimization:
+    enabled: true
+    update_frequency_hours: 12
+    price_sources: ["public_data", "simulated"]
+  confidence_threshold: 0.7
+
+# Event Simulation Configuration
+event_simulation:
+  enabled: true
+  realistic_events: true
+  event_types:
+    traffic_congestion:
+      probability: 0.25
+      severity_distribution: [0.4, 0.3, 0.2, 0.1]  # [low, medium, high, critical]
+    accidents:
+      probability: 0.08
+      severity_distribution: [0.5, 0.3, 0.15, 0.05]
+    maintenance:
+      road_probability: 0.05
+      rail_probability: 0.03
+    weather_disruptions:
+      monsoon_probability: 0.4  # During monsoon season
+      normal_probability: 0.15
+    industrial_strikes:
+      probability: 0.05
+      industrial_areas: ["mumbai", "pune", "ahmedabad"]
+    festival_traffic:
+      probability: 0.2  # During festival season
+      festival_months: [8, 9, 10, 11]
+  seasonal_effects:
+    monsoon_months: [6, 7, 8, 9]
+    festival_months: [8, 9, 10, 11]
+    winter_months: [12, 1, 2]
+
+# Location Profiles
+location_profiles:
+  mumbai:
+    population_density: "very_high"
+    industrial_activity: "high"
+    traffic_volume: "very_high"
+    weather_vulnerability: "medium"
+    accident_probability: 0.15
+    congestion_probability: 0.35
+    major_roads: ["NH48", "NH66", "Eastern Express Highway"]
+    rail_lines: ["Central Railway", "Western Railway"]
+  pune:
+    population_density: "high"
+    industrial_activity: "high"
+    traffic_volume: "high"
+    weather_vulnerability: "low"
+    accident_probability: 0.12
+    congestion_probability: 0.25
+    major_roads: ["NH48", "NH65", "Mumbai-Pune Expressway"]
+    rail_lines: ["Central Railway"]
+  ahmedabad:
+    population_density: "medium"
+    industrial_activity: "very_high"
+    traffic_volume: "medium"
+    weather_vulnerability: "high"  # Heat waves
+    accident_probability: 0.08
+    congestion_probability: 0.15
+    major_roads: ["NH48", "NH64"]
+    rail_lines: ["Western Railway"]
+  highway:
+    population_density: "low"
+    industrial_activity: "medium"
+    traffic_volume: "medium"
+    weather_vulnerability: "medium"
+    accident_probability: 0.10
+    congestion_probability: 0.20
+
+# Visualization
+visualization:
+  default_weights:
+    time: 0.4
+    cost: 0.4
+    co2: 0.2
+  map_center: [19.0760, 72.8777]  # Mumbai
+  default_zoom: 6
+  route_colors: ["blue", "red", "green", "purple", "orange"]
+
+# Data Processing
+data:
+  osm_file: "western-zone-latest.osm.pbf"
+  processed_data_dir: "data/processed"
+  cache_duration_hours: 24
+
+# API Configuration
+apis:
+  openweathermap:
+    base_url: "https://api.openweathermap.org/data/2.5"
+    timeout_seconds: 5
+    retry_attempts: 3
+    rate_limit_per_minute: 60
+  fuel_price:
+    update_frequency_hours: 12
+    default_prices:
+      mumbai_petrol: 102.5
+      pune_petrol: 104.2
+      ahmedabad_petrol: 96.8
+      diesel: 89.5
+
+# Logging
+logging:
+  level: "INFO"
+  file: "logs/multimodal.log"
+  max_file_size_mb: 10
+  backup_count: 5
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+# Performance
+performance:
+  max_concurrent_optimizations: 5
+  cache_size_mb: 100
+  optimization_timeout_seconds: 300
+  graph_loading_timeout_seconds: 60

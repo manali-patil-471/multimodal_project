@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-03-12T00:00:00.000Z" agent="GPT-5" version="22.1.0" type="device">
+  <diagram id="usecase1" name="Page-1" compressed="false">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Title -->
+        <mxCell id="title" value="UML Use Case Diagram: Prototype Multimodal Route Optimization System" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=16;fontColor=#1f4e79;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="120" y="10" width="960" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- System boundary -->
+        <mxCell id="boundary" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#1f4e79;" vertex="1" parent="1">
+          <mxGeometry x="140" y="60" width="940" height="640" as="geometry"/>
+        </mxCell>
+        <mxCell id="boundary_label" value="System boundary" style="text;html=1;align=center;verticalAlign=top;fontColor=#1f4e79;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="520" y="70" width="200" height="20" as="geometry"/>
+        </mxCell>
+
+        <!-- Actors -->
+        <mxCell id="actor_logistics" value="Logistics&#xa;Manager" style="shape=umlActor;html=1;strokeColor=#1f4e79;fontColor=#1f4e79;" vertex="1" parent="1">
+          <mxGeometry x="20" y="120" width="80" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="actor_user" value="User" style="shape=umlActor;html=1;strokeColor=#1f4e79;fontColor=#1f4e79;" vertex="1" parent="1">
+          <mxGeometry x="20" y="280" width="80" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="actor_fleet" value="Fleet&#xa;Operator" style="shape=umlActor;html=1;strokeColor=#1f4e79;fontColor=#1f4e79;" vertex="1" parent="1">
+          <mxGeometry x="20" y="440" width="80" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="actor_admin" value="System&#xa;Administrator" style="shape=umlActor;html=1;strokeColor=#1f4e79;fontColor=#1f4e79;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="235" width="100" height="140" as="geometry"/>
+        </mxCell>
+
+        <!-- Generalization (actors) -->
+        <mxCell id="gen1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;strokeColor=#1f4e79;" edge="1" parent="1" source="actor_logistics" target="actor_user">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="gen2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;strokeColor=#1f4e79;" edge="1" parent="1" source="actor_fleet" target="actor_user">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Use cases (left column) -->
+        <mxCell id="uc_src" value="Select Source City" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#1f4e79;fontColor=#1f4e79;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="240" y="140" width="320" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_dst" value="Select Destination City" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#1f4e79;fontColor=#1f4e79;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="240" y="190" width="320" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_weights" value="Configure Optimization Weights&#xa;(time, cost, environmental impact)" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#1f4e79;fontColor=#1f4e79;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="240" y="245" width="340" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_run" value="Run Route Optimization" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#1f4e79;fontColor=#1f4e79;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="240" y="325" width="320" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_view_opt" value="View Optimized Routes" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#1f4e79;fontColor=#1f4e79;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="240" y="380" width="320" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_view_details" value="View Route Details&#xa;(stages, transfers, metrics)" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#1f4e79;fontColor=#1f4e79;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="240" y="440" width="340" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_compare" value="Compare Routes&#xa;(time/cost/environmental impact)" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#1f4e79;fontColor=#1f4e79;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="240" y="520" width="340" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_dashboard" value="View Analytics Dashboard" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#1f4e79;fontColor=#1f4e79;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="240" y="600" width="320" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Use cases (right column) -->
+        <mxCell id="uc_load" value="Load Processed Data" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#1f4e79;fontColor=#1f4e79;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="700" y="110" width="300" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_config" value="Configure System Parameters" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#1f4e79;fontColor=#1f4e79;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="700" y="190" width="300" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_aco" value="Configure ACO Parameters&#xa;(ants, iterations)" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#1f4e79;fontColor=#1f4e79;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="700" y="250" width="300" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_penalties" value="Configure Transfer&#xa;Penalties (time/cost)" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#1f4e79;fontColor=#1f4e79;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="700" y="330" width="300" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Associations: User -->
+        <mxCell id="a1" style="edgeStyle=none;exitX=1;exitY=0.25;entryX=0;entryY=0.5;endArrow=none;startArrow=none;strokeColor=#1f4e79;" edge="1" parent="1" source="actor_user" target="uc_weights">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a2" style="edgeStyle=none;exitX=1;exitY=0.4;entryX=0;entryY=0.5;endArrow=none;startArrow=none;strokeColor=#1f4e79;" edge="1" parent="1" source="actor_user" target="uc_run">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a3" style="edgeStyle=none;exitX=1;exitY=0.55;entryX=0;entryY=0.5;endArrow=none;startArrow=none;strokeColor=#1f4e79;" edge="1" parent="1" source="actor_user" target="uc_view_opt">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a4" style="edgeStyle=none;exitX=1;exitY=0.7;entryX=0;entryY=0.5;endArrow=none;startArrow=none;strokeColor=#1f4e79;" edge="1" parent="1" source="actor_user" target="uc_view_details">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a5" style="edgeStyle=none;exitX=1;exitY=0.85;entryX=0;entryY=0.5;endArrow=none;startArrow=none;strokeColor=#1f4e79;" edge="1" parent="1" source="actor_user" target="uc_compare">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a6" style="edgeStyle=none;exitX=1;exitY=1;entryX=0;entryY=0.5;endArrow=none;startArrow=none;strokeColor=#1f4e79;" edge="1" parent="1" source="actor_user" target="uc_dashboard">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Associations: System Administrator -->
+        <mxCell id="c1" style="edgeStyle=none;exitX=0;exitY=0.4;entryX=1;entryY=0.5;endArrow=none;startArrow=none;strokeColor=#1f4e79;" edge="1" parent="1" source="actor_admin" target="uc_load">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="c2" style="edgeStyle=none;exitX=0;exitY=0.6;entryX=1;entryY=0.5;endArrow=none;startArrow=none;strokeColor=#1f4e79;" edge="1" parent="1" source="actor_admin" target="uc_config">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Include: Run Route Optimization includes source/destination selection -->
+        <mxCell id="inc_src" value="&lt;&lt;include&gt;&gt;" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endFill=0;dashed=1;strokeColor=#1f4e79;fontColor=#1f4e79;" edge="1" parent="1" source="uc_run" target="uc_src">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="610" y="345" />
+              <mxPoint x="610" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc_dst" value="&lt;&lt;include&gt;&gt;" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endFill=0;dashed=1;strokeColor=#1f4e79;fontColor=#1f4e79;" edge="1" parent="1" source="uc_run" target="uc_dst">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="610" y="345" />
+              <mxPoint x="610" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Extend: Details / Compare extend View Optimized -->
+        <mxCell id="ext_details" value="&lt;&lt;extend&gt;&gt;" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endFill=0;dashed=1;strokeColor=#1f4e79;fontColor=#1f4e79;" edge="1" parent="1" source="uc_view_details" target="uc_view_opt">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="470" />
+              <mxPoint x="630" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ext_compare" value="&lt;&lt;extend&gt;&gt;" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endFill=0;dashed=1;strokeColor=#1f4e79;fontColor=#1f4e79;" edge="1" parent="1" source="uc_compare" target="uc_view_opt">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="550" />
+              <mxPoint x="650" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Include: Configure System Parameters includes ACO + Transfer Penalties -->
+        <mxCell id="inc_aco" value="&lt;&lt;include&gt;&gt;" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endFill=0;dashed=1;strokeColor=#1f4e79;fontColor=#1f4e79;" edge="1" parent="1" source="uc_config" target="uc_aco">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="inc_penalties" value="&lt;&lt;include&gt;&gt;" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endFill=0;dashed=1;strokeColor=#1f4e79;fontColor=#1f4e79;" edge="1" parent="1" source="uc_config" target="uc_penalties">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

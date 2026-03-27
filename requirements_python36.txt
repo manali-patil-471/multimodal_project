@@ -1,0 +1,33 @@
+# Core dependencies (Python 3.6 compatible)
+networkx>=2.4
+pandas>=1.1.0
+numpy>=1.19.0
+geopandas>=0.8.0
+pyproj>=3.0.0
+
+# OSM data processing
+osmium>=2.14.0
+overpy>=0.6
+
+# Visualization
+streamlit>=1.10.0
+folium>=0.11.0
+plotly>=4.14.0
+matplotlib>=3.3.0
+
+# Web framework
+fastapi>=0.63.0
+uvicorn>=0.13.0
+
+# Data processing
+scipy>=1.5.0
+scikit-learn>=0.24.0
+
+# External APIs and real-time data
+requests>=2.24.0
+python-dotenv>=0.15.0
+
+# Utilities
+pydantic>=1.7.0
+tqdm>=4.50.0
+pyyaml>=5.3.0
